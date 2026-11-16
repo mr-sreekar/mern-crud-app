@@ -22,7 +22,7 @@ mern-crud-app/
 Open a terminal in `backend/`, install dependencies, and create a `.env` file:
 
 ```env
-PORT=3000
+PORT=8000
 MONGO_URI=mongodb://127.0.0.1:27017
 DB_NAME=mern_crud_app
 ```
@@ -36,7 +36,7 @@ npm install
 npm run dev
 ```
 
-The API runs at `http://localhost:3000` by default.
+With the sample configuration, the API runs at `http://localhost:8000`.
 
 ### 2. Start the frontend
 
@@ -47,7 +47,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite in your browser. The frontend currently sends API requests to `http://localhost:3000`.
+Open the local URL printed by Vite in your browser. The frontend sends API requests to `http://localhost:8000` by default. Set `VITE_API_URL` in `frontend/.env` to change the API origin.
 
 ## Frontend routes
 
